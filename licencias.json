@@ -25,7 +25,7 @@
       "fecha_emision": "2026-10-29",
       "dispositivos": [],
       "dispositivosUsados": 0,
-      "multinegocio": true
+      "multinegocio": false
     },
     {
       "hash": "f4d8cb439ef75a8cdc61407c05413d6f6ea9393bdfc76c2d3a9ade0798d94eb0",
@@ -111,6 +111,15 @@
       "fecha_emision": "2026-11-23",
       "dispositivos": [],
       "dispositivosUsados": 0
+    },
+    {
+      "hash": "577017e03523a20bd48938f3dab9fd4a297871a86b30b1d1b332d7b886bcbd38",
+      "cliente": "Punto - Los Pinos � ID: DEV-UY5CYW � Correo: lospinos@gmail.com Por favor envíenme el código de activación. ¡Gracias!",
+      "activo": true,
+      "tipo": "individual",
+      "multinegocio": false,
+      "fecha_emision": "2026-12-10",
+      "dispositivos": []
     }
   ]
 }
