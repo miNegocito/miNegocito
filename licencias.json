@@ -21,7 +21,7 @@
     {
       "hash": "9e902e819d7274d50124c302fc9f31b6d81e211aa2a72e0a718651b024bc1ceb",
       "cliente": "Punto - Los Pinos",
-      "activo": true,
+      "activo": false,
       "fecha_emision": "2026-10-29",
       "dispositivos": [],
       "dispositivosUsados": 0,
@@ -54,7 +54,7 @@
     },
     {
       "hash": "d6a16869c3e3b3f6e95b4e5e915f4a5b5743fabaa7642a8887974277bedc208d",
-      "cliente": "CABIN RG ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
+      "cliente": "CABIN RG ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ",
       "activo": true,
       "multinegocio": true,
       "fecha_emision": "2026-10-30",
@@ -72,7 +72,7 @@
     },
     {
       "hash": "458f84b121b50acb92dc34be07e4b49e42e13c9b3053c0d7708acd23f0ced86b",
-      "cliente": "La bodeguita del CariÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ±o",
+      "cliente": "La bodeguita del CariÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ±o",
       "activo": true,
       "tipo": "colectiva",
       "multinegocio": false,
@@ -104,11 +104,13 @@
     },
     {
       "hash": "ebf9195044eabbdd5d0d35dbbfa716ed1700a781da15b16cc07c598f13a99d81",
-      "cliente": "Productos de Uñas",
+      "cliente": "Productos de UÃ±as",
       "activo": true,
       "tipo": "individual",
       "multinegocio": false,
-      "fecha_emision": "2026-11-23"
+      "fecha_emision": "2026-11-23",
+      "dispositivos": [],
+      "dispositivosUsados": 0
     }
   ]
 }
